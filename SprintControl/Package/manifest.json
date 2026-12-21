@@ -1,4 +1,4 @@
-﻿{
+{
   "name": "SprintControl",
   "description": "Press SHIFT to toggle sprint. Sprint stops at low stamina and resumes when stamina recovers.",
   "version_number": "0.1.0",
